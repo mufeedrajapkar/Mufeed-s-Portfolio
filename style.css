@@ -459,6 +459,34 @@ nav {
     font-size: 0.9rem;
 }
 
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    border-radius: 8px;
+    color: var(--text-primary);
+    background: rgba(99, 102, 241, 0.08);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.project-link i {
+    color: var(--accent-primary);
+    font-size: 1.1rem;
+}
+
+.project-link:hover {
+    border-color: var(--accent-primary);
+    background: rgba(99, 102, 241, 0.16);
+    color: var(--text-primary);
+    transform: translateY(-2px);
+}
+
 /* Contact Section */
 .contact-content {
     text-align: center;
@@ -581,5 +609,6 @@ footer {
         gap: 1.5rem;
     }
 }
-/ *   U p d a t e d   * /  
+/ *   U p d a t e d   * / 
+ 
  
